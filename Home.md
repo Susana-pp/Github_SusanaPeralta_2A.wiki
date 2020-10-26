@@ -12,6 +12,12 @@
 
 Drakengard es un videojuego de rol y acción, donde el mundo, dividido en dos potencias, La Alianza y el Imperio, se mantiene estable gracias a los sellos. En el juego tú manejas a Caim, un guerrero de la Alianza, el corazón de Caim esta lleno de odio hacia los dragones, debido a que vio como su padre y su madre eran asesinados por un dragón del Imperio. Al ser asesinados los padres de Caim, este solo se quedó con su hermana Furiae, quien fue nombrada diosa, y posee un sello, que no debe ser roto aunque el Imperio trata de romperlos. Controlando a Caim, el jugador debe luchar contra las imponentes hordas imperiales y descubrir cuales son sus planes de destrucción.
 
+## Personajes Principales
 
+* Caim
+* Angelus
+* Inuart
+* Furiae
 
+Siguiente Juego >>
 

@@ -24,4 +24,4 @@ El juego sigue al protagonista Nier en su intento de encontrar una cura para una
 * Devola
 * Popola
 
-[<< Juego Anterior](https://github.com/Susana-pp/Github_SusanaPeralta_2A/wiki)
+[<< Juego Anterior](https://github.com/Susana-pp/Github_SusanaPeralta_2A/wiki/Drakengard)

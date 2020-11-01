@@ -21,5 +21,5 @@ Drakengard es un videojuego de rol y acción, donde el mundo, dividido en dos po
 * Inuart
 * Furiae
 
-Siguiente Juego >>
+[Siguiente Juego >>](https://github.com/Susana-pp/Github_SusanaPeralta_2A/wiki/Nier)
 
